@@ -1,0 +1,24 @@
+{
+  "name": "aegisdock-modular-shooter",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "description": "AegisDock: offline HTML5 Canvas 2D modular hex-docking space shooter with rigid-body CoM/inertia recalculation, BFS structural detachment, 3-stage carrier boss, and Web Audio synthesis (ClawHunt Order #10180)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "verify:sim": "node ../04_rubric_and_eval/verify_aegis_sim.mjs",
+    "verify:ui": "node ../04_rubric_and_eval/verify_aegis_ui.mjs --dist dist --out ../04_rubric_and_eval/eval_artifacts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "playwright-core": "^1.52.0",
+    "pngjs": "^7.0.0",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0"
+  }
+}

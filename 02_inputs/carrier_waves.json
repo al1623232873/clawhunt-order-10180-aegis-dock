@@ -1,0 +1,310 @@
+{
+  "schema": "aegisdock-carrier-waves-v1",
+  "order_id": "10180",
+  "seed": 42,
+  "tickHz": 60,
+  "interludeSeconds": 1.6,
+  "enemyArchetypes": {
+    "skiff": {
+      "hp": 28,
+      "radius": 18,
+      "speed": 105,
+      "fireInterval": 1.45,
+      "bulletSpeed": 250,
+      "bulletDamage": 8,
+      "score": 160,
+      "dropChance": 0.72,
+      "color": "#ff5d8f"
+    },
+    "corvette": {
+      "hp": 58,
+      "radius": 24,
+      "speed": 78,
+      "fireInterval": 1.75,
+      "bulletSpeed": 270,
+      "bulletDamage": 10,
+      "score": 320,
+      "dropChance": 0.95,
+      "color": "#ff9f1c"
+    },
+    "frigate": {
+      "hp": 96,
+      "radius": 30,
+      "speed": 58,
+      "fireInterval": 2,
+      "bulletSpeed": 240,
+      "bulletDamage": 12,
+      "score": 520,
+      "dropChance": 1,
+      "color": "#c77dff"
+    },
+    "interceptor": {
+      "hp": 16,
+      "radius": 13,
+      "speed": 150,
+      "fireInterval": 1.6,
+      "bulletSpeed": 265,
+      "bulletDamage": 7,
+      "score": 90,
+      "dropChance": 0.35,
+      "color": "#00f5d4"
+    }
+  },
+  "waves": [
+    {
+      "id": 1,
+      "title": "Salvage Recon",
+      "maxSeconds": 24,
+      "spawns": [
+        {
+          "at": 0.6,
+          "kind": "skiff",
+          "x": 240,
+          "y": -30,
+          "count": 4,
+          "dx": 240,
+          "every": 0.65,
+          "drop": "laser"
+        },
+        {
+          "at": 4.2,
+          "kind": "corvette",
+          "x": 380,
+          "y": -36,
+          "count": 2,
+          "dx": 520,
+          "every": 0.9,
+          "drop": "thruster"
+        },
+        {
+          "at": 8,
+          "kind": "skiff",
+          "x": 180,
+          "y": -30,
+          "count": 5,
+          "dx": 225,
+          "every": 0.5,
+          "drop": "reactor"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Flank Escort",
+      "maxSeconds": 26,
+      "spawns": [
+        {
+          "at": 0.6,
+          "kind": "corvette",
+          "x": 260,
+          "y": -36,
+          "count": 3,
+          "dx": 380,
+          "every": 0.85,
+          "drop": "shield"
+        },
+        {
+          "at": 4.5,
+          "kind": "frigate",
+          "x": 640,
+          "y": -44,
+          "count": 1,
+          "dx": 0,
+          "every": 0,
+          "drop": "laser"
+        },
+        {
+          "at": 7.5,
+          "kind": "skiff",
+          "x": 200,
+          "y": -30,
+          "count": 6,
+          "dx": 175,
+          "every": 0.45,
+          "drop": "thruster"
+        },
+        {
+          "at": 11.2,
+          "kind": "corvette",
+          "x": 340,
+          "y": -36,
+          "count": 2,
+          "dx": 600,
+          "every": 0.7,
+          "drop": "reactor"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Vanguard Breaker",
+      "maxSeconds": 28,
+      "spawns": [
+        {
+          "at": 0.6,
+          "kind": "frigate",
+          "x": 360,
+          "y": -44,
+          "count": 2,
+          "dx": 560,
+          "every": 1,
+          "drop": "laser"
+        },
+        {
+          "at": 4.5,
+          "kind": "corvette",
+          "x": 220,
+          "y": -36,
+          "count": 4,
+          "dx": 280,
+          "every": 0.65,
+          "drop": "shield"
+        },
+        {
+          "at": 9.5,
+          "kind": "skiff",
+          "x": 160,
+          "y": -30,
+          "count": 6,
+          "dx": 190,
+          "every": 0.4,
+          "drop": "thruster"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Aegis Dreadnought",
+      "boss": true,
+      "maxSeconds": 0,
+      "spawns": []
+    }
+  ],
+  "carrierBoss": {
+    "name": "Aegis Dreadnought",
+    "anchorX": 640,
+    "anchorY": 268,
+    "entryY": 268,
+    "entrySeconds": 2.4,
+    "transitionSeconds": 1.4,
+    "swayAmp": [
+      78,
+      125,
+      185
+    ],
+    "swayFreq": [
+      0.13,
+      0.19,
+      0.27
+    ],
+    "themes": [
+      "#24d1b8",
+      "#f7a428",
+      "#ff3b6b"
+    ],
+    "parts": [
+      {
+        "id": "bayL",
+        "kind": "bay",
+        "stage": 1,
+        "ox": -184,
+        "oy": 24,
+        "radius": 34,
+        "hp": 190,
+        "score": 1800
+      },
+      {
+        "id": "bayR",
+        "kind": "bay",
+        "stage": 1,
+        "ox": 184,
+        "oy": 24,
+        "radius": 34,
+        "hp": 190,
+        "score": 1800
+      },
+      {
+        "id": "turretNW",
+        "kind": "turret",
+        "stage": 2,
+        "orbitRadius": 132,
+        "orbitAngle": 0.7854,
+        "radius": 24,
+        "hp": 150,
+        "score": 1400
+      },
+      {
+        "id": "turretNE",
+        "kind": "turret",
+        "stage": 2,
+        "orbitRadius": 132,
+        "orbitAngle": 2.3562,
+        "radius": 24,
+        "hp": 150,
+        "score": 1400
+      },
+      {
+        "id": "turretSW",
+        "kind": "turret",
+        "stage": 2,
+        "orbitRadius": 132,
+        "orbitAngle": 3.927,
+        "radius": 24,
+        "hp": 150,
+        "score": 1400
+      },
+      {
+        "id": "turretSE",
+        "kind": "turret",
+        "stage": 2,
+        "orbitRadius": 132,
+        "orbitAngle": 5.4978,
+        "radius": 24,
+        "hp": 150,
+        "score": 1400
+      },
+      {
+        "id": "reactorCore",
+        "kind": "core",
+        "stage": 3,
+        "ox": 0,
+        "oy": 0,
+        "radius": 44,
+        "hp": 360,
+        "score": 7500
+      }
+    ],
+    "stage1": {
+      "droneSpawnInterval": 3.4,
+      "maxActiveDrones": 4,
+      "bayVolleyInterval": 1.35,
+      "bayVolleyCount": 4,
+      "bayBulletSpeed": 235
+    },
+    "stage2": {
+      "turretOrbitSpeed": 0.72,
+      "turretFireInterval": 0.78,
+      "turretBulletSpeed": 265,
+      "corePulseInterval": 2.2,
+      "corePulseCount": 14,
+      "corePulseSpeed": 185
+    },
+    "stage3": {
+      "ringInterval": 0.95,
+      "ringCount": 20,
+      "ringSpeed": 195,
+      "beamBurstInterval": 1.35,
+      "beamBurstCount": 5,
+      "beamBurstSpeed": 310
+    }
+  },
+  "replay": {
+    "seed": 42,
+    "ticks": 2400,
+    "expected": {
+      "score": 7360,
+      "moduleCount": 18,
+      "hash": "1b793e35"
+    }
+  }
+}

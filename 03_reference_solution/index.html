@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="AegisDock 轨道模块拼装太空射击 — offline Canvas 2D modular hex-docking space shooter with rigid-body CoM/inertia recalculation, BFS structural detachment, and 3-stage carrier boss." />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23050a14'/%3E%3Cpolygon points='32,8 44,15 44,29 32,36 20,29 20,15' fill='%23163b54' stroke='%2338e8ff' stroke-width='2.5'/%3E%3Cpolygon points='20,31 31,38 31,50 20,57 9,50 9,38' fill='%231b3b2d' stroke='%2344ff9a' stroke-width='2'/%3E%3Cpolygon points='44,31 55,38 55,50 44,57 33,50 33,38' fill='%233b2316' stroke='%23ff6b35' stroke-width='2'/%3E%3Ccircle cx='32' cy='22' r='5' fill='%23ffd93d'/%3E%3C/svg%3E" />
+    <title>AegisDock 轨道模块拼装太空射击</title>
+  </head>
+  <body data-screen="title">
+    <canvas id="aegis-canvas" aria-label="AegisDock modular spaceship canvas" role="img"></canvas>
+
+    <section id="layer-title" class="layer open" aria-hidden="false">
+      <div class="panel">
+        <p class="tag">ClawHunt #10180 · B1 Visual Coding</p>
+        <h1>AEGISDOCK <span>轨道模块拼装太空射击</span></h1>
+        <p class="desc">Salvage enemy turrets, lateral thrusters, deflector shields &amp; reactor pods onto hexagonal hardpoints in real time. Every docked module recalculates ship mass, Center of Mass &amp; Moment of Inertia — and bridge hits snap disconnected limbs adrift.</p>
+        <ul class="controls">
+          <li><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> / <kbd>↑←↓→</kbd> 4-way inertial thrust · <kbd>Mouse</kbd> torque aim · <kbd>Shift</kbd> brake</li>
+          <li><kbd>Left-Click</kbd> / <kbd>Space</kbd> synchronized multi-turret volley</li>
+          <li><kbd>Right-Click</kbd> / <kbd>E</kbd> magnetic tractor beam (auto-dock nearby salvage)</li>
+          <li><kbd>X</kbd> jettison module · <kbd>Z</kbd>/<kbd>C</kbd> manual torque · <kbd>P</kbd> pause · <kbd>R</kbd> restart · <kbd>M</kbd> mute</li>
+        </ul>
+        <button id="btn-launch" type="button" class="cta">UNDOCK &amp; LAUNCH <small>Enter</small></button>
+        <p class="foot">Seed <span id="seed-badge">42</span> · 60 Hz rigid-body hex simulation · append <code>?seed=42</code></p>
+      </div>
+    </section>
+
+    <section id="layer-pause" class="layer" aria-hidden="true">
+      <div class="panel narrow">
+        <h2>DOCKING PAUSED</h2>
+        <p class="desc">Inertial simulation frozen at current tick. Resume flight or reset to clean starting rig.</p>
+        <div class="actions">
+          <button id="btn-resume" type="button" class="cta">RESUME <small>P</small></button>
+          <button id="btn-pause-restart" type="button">RESTART <small>R</small></button>
+        </div>
+      </div>
+    </section>
+
+    <section id="layer-summary" class="layer" aria-hidden="true">
+      <div class="panel narrow">
+        <h2 id="summary-heading">VICTORY</h2>
+        <dl id="summary-stats" class="stats-grid"></dl>
+        <div class="actions">
+          <button id="btn-summary-restart" type="button" class="cta">REDEPLOY <small>R</small></button>
+          <button id="btn-summary-title" type="button">TITLE</button>
+        </div>
+      </div>
+    </section>
+
+    <div class="touch-dock" aria-label="Touch controls">
+      <button id="touch-magnet" type="button">MAG</button>
+      <button id="touch-fire" type="button">FIRE</button>
+      <button id="touch-brake" type="button">BRK</button>
+      <button id="touch-jettison" type="button">JETT</button>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,114 @@
+{
+  "schema_version": "clawhunt-manifest-v1",
+  "hash_normalization": "lf-text",
+  "order_id": "10180",
+  "track": "B1 Visual Coding",
+  "scene": "网页游戏·太空射击",
+  "difficulty": "专家",
+  "title": "AegisDock 轨道模块拼装太空射击",
+  "generated_at_utc": "2026-12-29T09:12:07.250Z",
+  "file_count": 25,
+  "bundle_sha256": "f839428d02ca5a7d426ccb34ef0fdd52bf8f5d9b6360682210768d386cd3e10d",
+  "files": {
+    ".gitattributes": {
+      "sha256": "c3f2462775c275dbe38bc0cace4533babbf894e3f073027f51be9e67cfe3f095",
+      "bytes": 127
+    },
+    ".gitignore": {
+      "sha256": "a4580d173ca437828b785b439b685b7f646ffef23da591f2b26e8d53eaf7759a",
+      "bytes": 72
+    },
+    "01_prompt/v1_hex_modular_ship.md": {
+      "sha256": "051750273a869d7316aff89cd58529eb0a678ed3225b093aded2f18b98d4732b",
+      "bytes": 3719
+    },
+    "01_prompt/v2_inertia_detachment.md": {
+      "sha256": "521c94a8e91ffccdbb0c2e4aea60800dd4d65cb92d44b54bf0a0dad75ac7cc5c",
+      "bytes": 3689
+    },
+    "01_prompt/v3_carrier_boss_audio.md": {
+      "sha256": "d071d53c3444bab43bba1a20f333443f283091150be479d2f5bb207522874ac4",
+      "bytes": 3665
+    },
+    "02_inputs/carrier_waves.json": {
+      "sha256": "a668b6f65235516d8a8378c8e02c997b26701d627b1321fffa64d7532c2fc821",
+      "bytes": 6073
+    },
+    "02_inputs/hex_hardpoints_spec.svg": {
+      "sha256": "076ef5c10bc306891918807566fdb8e4d39d8e1b563c91acc6b96c6bfd119807",
+      "bytes": 12609
+    },
+    "02_inputs/module_catalog.json": {
+      "sha256": "fe7f11bddd6e782600962c475ba03873a6148ac688feb4ef0b8f1a171a766e2b",
+      "bytes": 2878
+    },
+    "03_reference_solution/index.html": {
+      "sha256": "4d529da641793c146c8f8414cee6f3070764792f05a926f46f21c184f975ece5",
+      "bytes": 3883
+    },
+    "03_reference_solution/package-lock.json": {
+      "sha256": "74b3e0694b7b42615cbff3cc5240db2b3768d9f8b3827a1aa30dba76202180fe",
+      "bytes": 37448
+    },
+    "03_reference_solution/package.json": {
+      "sha256": "c397f3a535ea5c1e0ea22bfb44c972326a859483703d25ed1fc429c8e3b91e25",
+      "bytes": 844
+    },
+    "03_reference_solution/src/audio/synthSfx.ts": {
+      "sha256": "ada59478adde23e50cd539385db76f1cb82e3d6b635a171d0d8a7ac745278946",
+      "bytes": 4751
+    },
+    "03_reference_solution/src/main.ts": {
+      "sha256": "76e062e88df4f60249c88233e9884b53a2a514ca7ee2de5aedfb3df9f3a1a707",
+      "bytes": 28043
+    },
+    "03_reference_solution/src/render/spaceCanvas.ts": {
+      "sha256": "d64b5206fefa8ae8d63abd482d0d3f24a3fc012fecb3246d69f4168d72500df6",
+      "bytes": 50858
+    },
+    "03_reference_solution/src/sim/aegisEngine.ts": {
+      "sha256": "bd95dd97889cec2e787fa939bfa574ebab37e138e61046938ca51562ec487b22",
+      "bytes": 67404
+    },
+    "03_reference_solution/src/style.css": {
+      "sha256": "69a2516dc65c1afbe652dcb44d4295a6ea95caf2d5d4d97e48f8586ba9ba003d",
+      "bytes": 3676
+    },
+    "03_reference_solution/tsconfig.json": {
+      "sha256": "80fd0b530a7fca8369fffabe5e2a1a1c9c273b90405117b8ef9ee6eaee0720b1",
+      "bytes": 519
+    },
+    "03_reference_solution/vite.config.ts": {
+      "sha256": "177cff69b9ed7cfa01a0c5774216ca1192579f55b11dfaeef18b0c9aa8ef9806",
+      "bytes": 343
+    },
+    "04_rubric_and_eval/check_uniqueness.mjs": {
+      "sha256": "b6ac80679f24926dc26f67020460feebbe60f66a9b054610499e12eb582acf54",
+      "bytes": 18749
+    },
+    "04_rubric_and_eval/rubric.json": {
+      "sha256": "defeb32bacde1f3e6b211ddfe20cad27040058db4ecb60bd68f2bae5da0d0a0e",
+      "bytes": 9833
+    },
+    "04_rubric_and_eval/rubric.md": {
+      "sha256": "68043933181904e9a5ffb2d36c30e3a25109977999318431f654e020876c8de6",
+      "bytes": 6651
+    },
+    "04_rubric_and_eval/verify_aegis_sim.mjs": {
+      "sha256": "d3e4327c92a02c875f7f7f5a5286725888a9f53686b2fad9bbc906f6aeaf6599",
+      "bytes": 53521
+    },
+    "04_rubric_and_eval/verify_aegis_ui.mjs": {
+      "sha256": "22285767ad0df8c34501a5e456cd903a45a5a74a9f49325aaca07ebe1b4b465e",
+      "bytes": 67217
+    },
+    "LICENSES_AND_RIGHTS.md": {
+      "sha256": "17ee71f43daa07592a50bbda59615e4c22e969d378708933cc1f5a0adcdb48c1",
+      "bytes": 4548
+    },
+    "README.md": {
+      "sha256": "5b14c59dafea113e586c775077280c6642bc43edd300e01e2d3643e297f6f30a",
+      "bytes": 2920
+    }
+  }
+}

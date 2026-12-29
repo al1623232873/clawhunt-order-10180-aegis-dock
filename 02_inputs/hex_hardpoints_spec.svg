@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720">
+  <defs>
+    <linearGradient id="dockBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b1628" />
+      <stop offset="100%" stop-color="#050a14" />
+    </linearGradient>
+    <radialGradient id="coreFill" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#5ef2ff" />
+      <stop offset="65%" stop-color="#17668a" />
+      <stop offset="100%" stop-color="#0a2438" />
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="720" fill="url(#dockBg)" />
+  <rect x="14" y="14" width="1172" height="692" rx="12" fill="none" stroke="#38e8ff" stroke-opacity="0.45" stroke-width="1.6" />
+
+  <!-- Title -->
+  <text x="38" y="52" fill="#38e8ff" font-family="ui-monospace, Consolas, monospace" font-size="22" font-weight="700">AEGISDOCK · HEX HARDPOINT TOPOLOGY, CoM/INERTIA &amp; BFS DETACHMENT SPEC</text>
+  <text x="38" y="74" fill="#8cb4d9" font-family="ui-monospace, Consolas, monospace" font-size="12">Flat-top axial (q, r) · R = 22 px · x = 1.5 R q, y = √3 R (r + q/2) · Max ring = 3 · Order #10180</text>
+
+  <!-- LEFT PANEL: Hex Ship Assembly + CoM + Open Hardpoints -->
+  <g transform="translate(38,98)">
+    <rect width="554" height="580" rx="10" fill="#07101f" stroke="#2a486e" stroke-width="1.4" />
+    <text x="20" y="30" fill="#ffd93d" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700">1. AXIAL HEX HARDPOINTS &amp; LIVE RIGID-BODY CoM</text>
+
+    <!-- Hex Diagram centered at (277, 290), display scale 2.1x (R_vis = 46) -->
+    <g transform="translate(277,290)">
+      <!-- Forward nose axis -->
+      <line x1="0" y1="-220" x2="0" y2="210" stroke="#38e8ff" stroke-opacity="0.22" stroke-dasharray="6 6" />
+      <line x1="-220" y1="0" x2="220" y2="0" stroke="#38e8ff" stroke-opacity="0.22" stroke-dasharray="6 6" />
+      <text x="8" y="-204" fill="#38e8ff" font-family="ui-monospace, Consolas, monospace" font-size="11">-Y FORWARD NOSE</text>
+
+      <!-- Ghost open hardpoints -->
+      <g fill="#38e8ff" fill-opacity="0.06" stroke="#38e8ff" stroke-opacity="0.4" stroke-width="1.5" stroke-dasharray="5 4">
+        <!-- (-1, 0) at (-69, -40) -->
+        <polygon points="-25,-40 -47,-2 -91,-2 -113,-40 -91,-78 -47,-78" />
+        <!-- (1, -1) at (69, -40) -->
+        <polygon points="113,-40 91,-2 47,-2 25,-40 47,-78 91,-78" />
+        <!-- (0, 1) at (0, +80) -->
+        <polygon points="44,80 22,118 -22,118 -44,80 -22,42 22,42" />
+      </g>
+      <text x="-69" y="-36" text-anchor="middle" fill="#6ca8cc" font-family="ui-monospace, Consolas, monospace" font-size="10">OPEN (-1,0)</text>
+      <text x="69" y="-36" text-anchor="middle" fill="#6ca8cc" font-family="ui-monospace, Consolas, monospace" font-size="10">OPEN (+1,-1)</text>
+      <text x="0" y="84" text-anchor="middle" fill="#6ca8cc" font-family="ui-monospace, Consolas, monospace" font-size="10">OPEN (0,+1)</text>
+
+      <!-- Core (0, 0) -->
+      <g>
+        <polygon points="44,0 22,38 -22,38 -44,0 -22,-38 22,-38" fill="url(#coreFill)" stroke="#38e8ff" stroke-width="3" />
+        <text x="0" y="-4" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">CORE</text>
+        <text x="0" y="13" text-anchor="middle" fill="#d9fbff" font-family="ui-monospace, Consolas, monospace" font-size="10">(0,0) 12t</text>
+      </g>
+
+      <!-- Nose Laser (0, -1) at (0, -80) -->
+      <g transform="translate(0,-80)">
+        <rect x="-12" y="-56" width="7" height="24" fill="#ff6b35" />
+        <rect x="5" y="-56" width="7" height="24" fill="#ff6b35" />
+        <polygon points="44,0 22,38 -22,38 -44,0 -22,-38 22,-38" fill="#19253b" stroke="#ff6b35" stroke-width="2.8" />
+        <text x="0" y="-4" text-anchor="middle" fill="#ffd166" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">LASER</text>
+        <text x="0" y="13" text-anchor="middle" fill="#ffb899" font-family="ui-monospace, Consolas, monospace" font-size="10">(0,-1) 4.5t</text>
+      </g>
+
+      <!-- Rear-Left Thruster (-1, +1) at (-69, +40) -->
+      <g transform="translate(-69,40)">
+        <polygon points="44,0 22,38 -22,38 -44,0 -22,-38 22,-38" fill="#102924" stroke="#44ff9a" stroke-width="2.8" />
+        <polygon points="-10,38 0,68 10,38" fill="#44ff9a" fill-opacity="0.8" />
+        <text x="0" y="-4" text-anchor="middle" fill="#c8ffe0" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">THRUSTER</text>
+        <text x="0" y="13" text-anchor="middle" fill="#82f7ba" font-family="ui-monospace, Consolas, monospace" font-size="10">(-1,+1) 3.2t</text>
+      </g>
+
+      <!-- Rear-Right Reactor (+1, 0) at (+69, +40) -->
+      <g transform="translate(69,40)">
+        <polygon points="44,0 22,38 -22,38 -44,0 -22,-38 22,-38" fill="#2b2612" stroke="#ffd93d" stroke-width="2.8" />
+        <text x="0" y="-4" text-anchor="middle" fill="#fff7cc" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">REACTOR</text>
+        <text x="0" y="13" text-anchor="middle" fill="#ffd93d" font-family="ui-monospace, Consolas, monospace" font-size="10">(+1,0) 6.4t</text>
+      </g>
+
+      <!-- Outer Shield (+2, 0) at (+138, +80) -->
+      <g transform="translate(138,80)">
+        <polygon points="44,0 22,38 -22,38 -44,0 -22,-38 22,-38" fill="#181c3e" stroke="#7b7bff" stroke-width="2.8" />
+        <text x="0" y="-4" text-anchor="middle" fill="#d5d8ff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">SHIELD</text>
+        <text x="0" y="13" text-anchor="middle" fill="#a2a7ff" font-family="ui-monospace, Consolas, monospace" font-size="10">(+2,0) 5.0t</text>
+      </g>
+
+      <!-- Shifted CoM Crosshair Marker -->
+      <g transform="translate(28, 12)">
+        <circle cx="0" cy="0" r="8" fill="none" stroke="#ffd93d" stroke-width="2.2" />
+        <line x1="-14" y1="0" x2="14" y2="0" stroke="#ffd93d" stroke-width="2" />
+        <line x1="0" y1="-14" x2="0" y2="14" stroke="#ffd93d" stroke-width="2" />
+        <text x="16" y="-8" fill="#ffd93d" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">LIVE CoM</text>
+      </g>
+    </g>
+
+    <!-- Physics equations box -->
+    <rect x="20" y="486" width="514" height="74" rx="8" fill="#0b1a30" stroke="#38e8ff" stroke-opacity="0.4" />
+    <text x="34" y="510" fill="#ffffff" font-family="ui-monospace, Consolas, monospace" font-size="12" font-weight="700">M = Σ m_i    |    CoM = (1/M) Σ m_i · p_i    |    I = Σ m_i · |p_i - CoM|²</text>
+    <text x="34" y="532" fill="#8cb4d9" font-family="ui-monospace, Consolas, monospace" font-size="11">Linear accel: a = F / M    ·    Angular accel: α = τ / (I_core_self + I)</text>
+    <text x="34" y="550" fill="#44ff9a" font-family="ui-monospace, Consolas, monospace" font-size="11">Analytical verification bound: relative error &lt; 1e-4 across all hex rigs</text>
+  </g>
+
+  <!-- RIGHT PANEL: BFS Connectivity Detachment + 4 Module Archetypes -->
+  <g transform="translate(612,98)">
+    <rect width="550" height="316" rx="10" fill="#07101f" stroke="#2a486e" stroke-width="1.4" />
+    <text x="20" y="30" fill="#ff6b35" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700">2. BRIDGE DESTRUCTION → BFS SUBGRAPH DETACHMENT</text>
+
+    <!-- Chain schematic: Core -> [DESTROYED BRIDGE] -X-> Detached Outer Branch -->
+    <g transform="translate(88,155)">
+      <!-- Core (0,0) -->
+      <polygon points="36,0 18,31 -18,31 -36,0 -18,-31 18,-31" fill="url(#coreFill)" stroke="#38e8ff" stroke-width="2.6" />
+      <text x="0" y="4" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, Consolas, monospace" font-size="11" font-weight="700">CORE</text>
+      <text x="0" y="52" text-anchor="middle" fill="#44ff9a" font-family="ui-monospace, Consolas, monospace" font-size="10">BFS ROOT (0,0)</text>
+
+      <!-- Core-connected neighbor (0,-1) -->
+      <g transform="translate(0,-72)">
+        <polygon points="32,0 16,28 -16,28 -32,0 -16,-28 16,-28" fill="#19253b" stroke="#44ff9a" stroke-width="2.4" />
+        <text x="0" y="4" text-anchor="middle" fill="#c8ffe0" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">KEPT</text>
+      </g>
+
+      <!-- Destroyed bridge (+1,0) -->
+      <g transform="translate(112,0)">
+        <polygon points="34,0 17,29 -17,29 -34,0 -17,-29 17,-29" fill="#2d1118" stroke="#ff3b6b" stroke-width="2.4" stroke-dasharray="5 4" />
+        <line x1="-18" y1="-18" x2="18" y2="18" stroke="#ff3b6b" stroke-width="3" />
+        <line x1="18" y1="-18" x2="-18" y2="18" stroke="#ff3b6b" stroke-width="3" />
+        <text x="0" y="52" text-anchor="middle" fill="#ff6b8a" font-family="ui-monospace, Consolas, monospace" font-size="10">BRIDGE HIT (HP=0)</text>
+      </g>
+
+      <!-- Separation arrow -->
+      <line x1="158" y1="0" x2="218" y2="0" stroke="#ffd93d" stroke-width="2.6" stroke-dasharray="6 4" />
+      <polygon points="224,0 212,-7 212,7" fill="#ffd93d" />
+      <text x="190" y="-14" text-anchor="middle" fill="#ffd93d" font-family="ui-monospace, Consolas, monospace" font-size="10">DETACH!</text>
+
+      <!-- Detached drifting modules (+2,0) and (+3,0) -->
+      <g transform="translate(268,-10) rotate(12)">
+        <polygon points="32,0 16,28 -16,28 -32,0 -16,-28 16,-28" fill="#20203a" stroke="#ff9f43" stroke-width="2.4" />
+        <text x="0" y="4" text-anchor="middle" fill="#ffd166" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">DRIFT</text>
+      </g>
+      <g transform="translate(348,18) rotate(-16)">
+        <polygon points="32,0 16,28 -16,28 -32,0 -16,-28 16,-28" fill="#1b1c3e" stroke="#7b7bff" stroke-width="2.4" />
+        <text x="0" y="4" text-anchor="middle" fill="#d5d8ff" font-family="ui-monospace, Consolas, monospace" font-size="10" font-weight="700">DRIFT</text>
+      </g>
+      <text x="308" y="68" text-anchor="middle" fill="#ff9f43" font-family="ui-monospace, Consolas, monospace" font-size="10">Unreachable from (0,0) → Free Salvage</text>
+    </g>
+    <text x="20" y="286" fill="#8cb4d9" font-family="ui-monospace, Consolas, monospace" font-size="11">Loops with redundant paths stay attached; isolated subgraphs separate with impulse.</text>
+
+    <!-- Bottom-Right Card: Module Spec Summary Table -->
+    <g transform="translate(0,336)">
+      <rect width="550" height="244" rx="10" fill="#07101f" stroke="#2a486e" stroke-width="1.4" />
+      <text x="20" y="28" fill="#38e8ff" font-family="ui-monospace, Consolas, monospace" font-size="14" font-weight="700">3. MODULE CATALOG SUMMARY (02_inputs/module_catalog.json)</text>
+      <g font-family="ui-monospace, Consolas, monospace" font-size="11">
+        <text x="20" y="58" fill="#8cb4d9" font-weight="700">MODULE</text>
+        <text x="150" y="58" fill="#8cb4d9" font-weight="700">MASS</text>
+        <text x="220" y="58" fill="#8cb4d9" font-weight="700">HP</text>
+        <text x="275" y="58" fill="#8cb4d9" font-weight="700">PRIMARY ROLE / BONUS</text>
+        <line x1="20" y1="68" x2="530" y2="68" stroke="#2a486e" />
+
+        <text x="20" y="94" fill="#38e8ff" font-weight="700">core</text>
+        <text x="150" y="94" fill="#e6f2ff">12.0t</text>
+        <text x="220" y="94" fill="#e6f2ff">140</text>
+        <text x="275" y="94" fill="#c7dcf5">BFS root · +100 Energy · +45 Shield · Nose Gun</text>
+
+        <text x="20" y="126" fill="#ff6b35" font-weight="700">laser</text>
+        <text x="150" y="126" fill="#e6f2ff">4.5t</text>
+        <text x="220" y="126" fill="#e6f2ff">34</text>
+        <text x="275" y="126" fill="#c7dcf5">Synced Laser Barrel · 11 dmg · 4.2 E/shot</text>
+
+        <text x="20" y="158" fill="#44ff9a" font-weight="700">thruster</text>
+        <text x="150" y="158" fill="#e6f2ff">3.2t</text>
+        <text x="220" y="158" fill="#e6f2ff">30</text>
+        <text x="275" y="158" fill="#c7dcf5">+1350 Thrust · +16500 Torque compensation</text>
+
+        <text x="20" y="190" fill="#7b7bff" font-weight="700">shield</text>
+        <text x="150" y="190" fill="#e6f2ff">5.0t</text>
+        <text x="220" y="190" fill="#e6f2ff">44</text>
+        <text x="275" y="190" fill="#c7dcf5">+45 Shield Max · +7.5/s regen · Hex Barrier</text>
+
+        <text x="20" y="222" fill="#ffd93d" font-weight="700">reactor</text>
+        <text x="150" y="222" fill="#e6f2ff">6.4t</text>
+        <text x="220" y="222" fill="#e6f2ff">32</text>
+        <text x="275" y="222" fill="#c7dcf5">+55 Energy Max · +16/s Energy Recharge</text>
+      </g>
+    </g>
+  </g>
+</svg>
